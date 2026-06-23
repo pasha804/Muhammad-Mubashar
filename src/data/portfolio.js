@@ -1,0 +1,91 @@
+export const projects = [
+  {
+    id: "1",
+    Title: "Portfolio Website",
+    Description: "A modern, fully-responsive personal portfolio built with React, Tailwind CSS, and Framer Motion featuring smooth animations and dark theme.",
+    Img: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80",
+    Link: "https://muhammad-mubashar.vercel.app",
+    Github: "https://github.com/Muhammad-Mubashar/portfolio",
+    Youtube: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    TechStack: ["React", "Tailwind CSS", "Framer Motion"],
+  },
+  {
+    id: "2",
+    Title: "E-Commerce App",
+    Description: "Full-featured e-commerce platform with product listings, cart management, and payment integration built with React and Node.js.",
+    Img: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&q=80",
+    Link: "https://ecommerce-demo.vercel.app",
+    Github: "https://github.com/Muhammad-Mubashar/ecommerce",
+    Youtube: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    TechStack: ["React", "Node.js", "MongoDB"],
+  },
+  {
+    id: "3",
+    Title: "Weather Dashboard",
+    Description: "Real-time weather dashboard with beautiful visualizations, location search, and 7-day forecasts using OpenWeatherMap API.",
+    Img: "https://images.unsplash.com/photo-1504608524841-42584120d1aa?w=600&q=80",
+    Link: "https://weather-dash.vercel.app",
+    Github: "https://github.com/Muhammad-Mubashar/weather-app",
+    Youtube: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    TechStack: ["React", "API Integration", "Chart.js"],
+  },
+  {
+    id: "4",
+    Title: "Task Manager Pro",
+    Description: "A sleek productivity app with drag-and-drop task management, priority levels, deadlines, and team collaboration features.",
+    Img: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&q=80",
+    Link: "https://taskmanager.vercel.app",
+    Github: "https://github.com/Muhammad-Mubashar/task-manager",
+    Youtube: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    TechStack: ["React", "TypeScript", "Zustand"],
+  },
+  {
+    id: "5",
+    Title: "Social Media Dashboard",
+    Description: "Analytics dashboard for social media metrics with real-time data, interactive charts, and audience insights.",
+    Img: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+    Link: "https://social-dash.vercel.app",
+    Github: "https://github.com/Muhammad-Mubashar/social-dashboard",
+    Youtube: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    TechStack: ["React", "D3.js", "Tailwind CSS"],
+  },
+  {
+    id: "6",
+    Title: "Chat Application",
+    Description: "Real-time chat application with rooms, direct messaging, file sharing, and emoji reactions built with Socket.io.",
+    Img: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&q=80",
+    Link: "https://chat-app.vercel.app",
+    Github: "https://github.com/Muhammad-Mubashar/chat-app",
+    Youtube: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    TechStack: ["React", "Socket.io", "Node.js"],
+  },
+];
+
+export const certificates = [
+  {
+    Img: "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=400&q=80",
+    Title: "React Developer",
+  },
+  {
+    Img: "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=400&q=80",
+    Title: "JavaScript Advanced",
+  },
+  {
+    Img: "https://images.unsplash.com/photo-1517433456452-f9633a875f6f?w=400&q=80",
+    Title: "Web Design",
+  },
+];
+
+export const techStacks = [
+  { icon: "html.svg", language: "HTML" },
+  { icon: "css.svg", language: "CSS" },
+  { icon: "javascript.svg", language: "JavaScript" },
+  { icon: "tailwind.svg", language: "Tailwind CSS" },
+  { icon: "reactjs.svg", language: "ReactJS" },
+  { icon: "vite.svg", language: "Vite" },
+  { icon: "nodejs.svg", language: "Node JS" },
+  { icon: "bootstrap.svg", language: "Bootstrap" },
+  { icon: "MUI.svg", language: "Material UI" },
+  { icon: "vercel.svg", language: "Vercel" },
+  { icon: "SweetAlert.svg", language: "SweetAlert2" },
+];

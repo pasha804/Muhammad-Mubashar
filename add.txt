@@ -1,0 +1,52 @@
+HOW TO ADD PROJECTS, VIDEO LINKS, AND CERTIFICATES
+===================================================
+
+You don't need Firebase anymore! All of your portfolio data is now safely stored in a single, easy-to-edit file. 
+
+To add or modify anything, simply open this file in your code editor:
+👉 src/data/portfolio.js
+
+---------------------------------------------------
+1. HOW TO ADD A PROJECT
+---------------------------------------------------
+Inside `src/data/portfolio.js`, you will see an array called `projects`. 
+To add a new project, just copy an existing block and paste it at the bottom, or create a new one like this:
+
+  {
+    id: "7", // Make sure each project has a unique ID number
+    Title: "My New Website",
+    Description: "This is a brief description of my awesome new project.",
+    Img: "https://your-image-url.com/screenshot.jpg", // Link to your project screenshot
+    Link: "https://my-website-live-demo.com", // Link to the live website
+    Github: "https://github.com/Muhammad-Mubashar/my-new-website", // Link to GitHub code
+    Youtube: "https://www.youtube.com/watch?v=YOUR_VIDEO_ID", // 👉 THIS IS YOUR VIDEO LINK
+    TechStack: ["React", "Tailwind", "Node.js"] // List of technologies used
+  }
+
+**About the Video Link:**
+The "Youtube" line is what creates the red "Demo" button on your portfolio cards. If you don't have a YouTube video for a project, you can simply delete the `Youtube: "..."` line, and the red button will automatically disappear!
+
+---------------------------------------------------
+2. HOW TO ADD A CERTIFICATE
+---------------------------------------------------
+Scroll down in `src/data/portfolio.js` to find the `certificates` array. 
+To add a new certificate, add a new block like this:
+
+  {
+    Img: "https://link-to-your-certificate-image.com/cert.jpg",
+    Title: "Advanced CSS Certification",
+  }
+
+---------------------------------------------------
+3. HOW TO ADD TECH STACK ICONS
+---------------------------------------------------
+Scroll to the bottom of `src/data/portfolio.js` to find the `techStacks` array.
+To add a new technology you've learned, add a new block:
+
+  { 
+    icon: "name-of-icon.svg", // Make sure this SVG exists in your 'public' folder
+    language: "Python" 
+  }
+
+---------------------------------------------------
+Save the file, and your website will instantly update! No need to rebuild or restart anything during development.
